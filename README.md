@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Swaraj%20Gupta&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=Senior%20FullStack%20Engineer%20%C2%B7%20Distributed%20Systems%20%C2%B7%20AI%20Infrastructure&descAlignY=58&descSize=16&descColor=a8b2d8&animation=fadeIn" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=7DF9FF&center=true&vCenter=true&multiline=false&width=700&lines=5%2B+years+building+enterprise+distributed+systems;Java+21+%C2%B7+Spring+Boot+%C2%B7+React+%C2%B7+Kafka+%C2%B7+Redis+%C2%B7+AWS;Currently+building+Loom+%E2%80%94+media+platform+for+creators;Open+to+Founding+Engineer+%26+SDE3+%2F+Senior+Software+Engineer+roles)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1000&color=7DF9FF&center=true&vCenter=true&multiline=false&width=700&lines=5%2B+years+building+enterprise+distributed+systems;Java+21+%C2%B7+Spring+Boot+%C2%B7+React+%C2%B7+Kafka+%C2%B7+Redis+%C2%B7+AWS;Currently+building+in+stealth+%E2%80%94+digital+content+%26+AI+infra;Open+to+Founding+Engineer+%26+SDE3+%2F+Senior+Software+Engineer+roles)](https://git.io/typing-svg)
 
 <br/>
 
@@ -27,7 +27,7 @@ public class SwarajGupta extends Engineer {
 
     private final String role     = "Software Engineer II @ Cisco";
     private final int    years    = 5;
-    private final String building = "Loom — media-first platform for content creators";
+    private final String building = "Project Helix — media-first platform for content creators (stealth)";
     private final String learning = "AI Agent Architecture · LLD patterns · DSA";
     private final String openTo   = "Founding Engineer | SDE3/Senior Software Engineer Roles";
 
@@ -53,9 +53,11 @@ public class SwarajGupta extends Engineer {
 | 🔍 Data integrity detection | **73% faster** across 12+ pipelines |
 | 🧠 RAG platform precision | **+65%** (FastAPI + Ollama) |
 | ⚡ Redis caching latency | **95% reduction**, 99% cache hit rate |
-| 💰 Revenue impact | **15% uplift** via self-service Trade-In platform |
+| 💰 Revenue impact | **20% revenue growth** via Redis caching layer |
+| 💰 Revenue uplift | **15% uplift** via self-service Trade-In platform |
 | 🚀 Team productivity | **25–35% lift** via GitHub Copilot rollout |
 | 🔐 Security | **100%** hardcoded credentials eliminated |
+| 🤖 AI debug time | **50% reduction** via MCP server tooling |
 
 </div>
 
@@ -105,6 +107,7 @@ public class SwarajGupta extends Engineer {
 ![Ollama](https://img.shields.io/badge/Ollama-000000?style=for-the-badge&logo=ollama&logoColor=white)
 ![LangSmith](https://img.shields.io/badge/LangSmith-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
 ![Weaviate](https://img.shields.io/badge/Weaviate-FF1E56?style=for-the-badge&logoColor=white)
+![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP_Protocol-7C3AED?style=for-the-badge&logoColor=white)
 
@@ -124,8 +127,8 @@ public class SwarajGupta extends Engineer {
 - 🔄 **Java 8 → Java 21** + Spring Boot 3.5 migration across **7 enterprise services** — zero downtime, zero consumer breakage
 - ⚡ Built **Kafka Offset Framework** for 27+ production jobs — recovery time slashed from **2–3 hrs to < 5 min**, fully automated
 - 📊 Multi-partition keying strategy delivered **40–50% Kafka throughput boost**, cleared lag on millions of daily records
-- 🔍 **Cross-system Data Integrity Platform** (Oracle + MongoDB + Elasticsearch) — 73% faster detection, 4x throughput via parallel execution
-- 🤖 Built **RAG Q&A platform** (FastAPI + Ollama) with 65% precision gain; shipped MCP server with 8 LLM-callable tools
+- 🔍 **Cross-system Data Integrity Platform** (Oracle + MongoDB + Elasticsearch) — 73% faster detection, 4× throughput via parallel execution
+- 🤖 Built **RAG Q&A platform** (FastAPI + Ollama) with 65% precision gain; shipped MCP server with 8 LLM-callable tools — 50% reduction in AI debug time
 - 🔐 **Conjur secrets integration** — eliminated 100% of hardcoded credentials across 3 environments
 - 🚀 Led GitHub Copilot rollout — **25–35% productivity lift** team-wide, mentored 5+ engineers
 - 🏆 Awards: **Getting to Finish Line ×2**, **Think Really Big**, **Play to Win ×3**, **Drive Durable Growth**
@@ -140,7 +143,7 @@ public class SwarajGupta extends Engineer {
 > *Java · Spring Boot · Redis · Spring Batch · Microservices*
 
 - 🥇 **Top 5% performer** 3 years running — led 6 engineers across full delivery cycles for a **$200M client**
-- ⚡ Redis caching layer delivered **95% latency reduction** with 99% cache hit rate, recovered 20% revenue during API outages
+- ⚡ Redis caching layer delivered **95% latency reduction** with 99% cache hit rate — recovered **20% revenue** during API outages
 - 💰 Self-service **Trade-In Platform** with event-driven coupon support — **15% revenue uplift**
 - 🔄 Spring Batch replaced manual insurance file processing; Spring Retry **eliminated all manual reruns**
 - 🛡️ Log4j patch: Spring Boot v2.3.3 → v2.7.18, full dependency audit, **zero regression**
@@ -154,11 +157,12 @@ public class SwarajGupta extends Engineer {
 
 <div align="center">
 
-| Project | Stack | Status |
-|:---|:---|:---|
-| 🎬 **Loom** — media-first platform for content creators | React · FastAPI · AWS | 🟡 Building |
-| 🔭 **Orion** — stealth AI infrastructure project | Spring Boot · FastAPI · Qdrant · Ollama · n8n | 🟡 Active |
-| ⚙️ **Scaffold Generator** — POC scaffolds via Claude API | FastAPI · Claude API | ✅ Shipped |
+| Project | Description | Stack | Status |
+|:---|:---|:---|:---|
+| 🎬 **Project Helix** | Full-stack web app targeting fragmented workflow problems in digital content management. File organization, pipeline automation, cloud deployment. Stealth mode. | React · FastAPI · AWS | 🟡 Active · Primary Focus |
+| 🔭 **Project Nexus** | Self-hosted AI infrastructure — custom RAG pipelines, tool integrations, episodic memory. Fully owned stack, zero cloud dependency. | Spring Boot · FastAPI · Qdrant · Ollama · n8n | 🟡 In Progress |
+| ⚙️ **Project Forge** | Developer productivity tool — accepts natural language input and auto-generates production-ready project scaffolds via LLM API. Dockerfiles, configs, zero boilerplate. | FastAPI · LLM API · Docker | ✅ Shipped · POC |
+| 🔌 **Project Bridge** | AI-native internal tooling layer — FastMCP, LangSmith observability, enterprise secrets management. 8 LLM-callable tools. 50% AI debug time reduction. | FastMCP · LangSmith · Conjur · FastAPI | ✅ Shipped · Internal |
 
 </div>
 
