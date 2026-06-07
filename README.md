@@ -183,7 +183,6 @@ public class SwarajGupta extends Engineer {
 
 I build at the intersection of **enterprise engineering depth** and **indie hacker velocity** — obsessed with systems that scale, products that ship, and code that actually matters.
 
-
 ---
 
 <div align="center">
